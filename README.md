@@ -1,4 +1,4 @@
-# Parts Catalog Export Automation
+# ACES XML Export Automation
 
 **This Python workflow turns a parts catalog spreadsheet into a batch of export requests and emails the outcome of each one.** An analyst chooses a cutoff date. The program finds records last loaded before that date, looks up the settings each export needs and submits the requests through the existing catalog website.
 
