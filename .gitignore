@@ -1,0 +1,25 @@
+# Private settings, workbooks and run artifacts
+/config/*
+!/config/config.example.json
+.env
+.env.*
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+*.log
+/output/
+/diagnostics/
+/logs/
+/state/
+
+# Local tools and generated files
+.venv/
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.DS_Store
+Thumbs.db

@@ -1,0 +1,31 @@
+{
+  "paths": {
+    "tracker_directory": "<tracker-directory>",
+    "part_type_mapping": "<part-type-mapping-workbook.xlsx>",
+    "brand_mapping": "<brand-mapping-workbook.xlsx>"
+  },
+  "tracker": {
+    "file_name_regex": "^Tracker_(\\d{8})\\.xlsx$",
+    "date_format": "%m%d%Y",
+    "sheet_name": "Tracker"
+  },
+  "part_type_mapping": {
+    "sheet_name": "Part Types"
+  },
+  "brand_mapping": {
+    "sheet_name": "Brands"
+  },
+  "columns": {
+    "last_successful_load": "MDM Last Successful File Load",
+    "aces_part_terminology": "ACES Part Terminology",
+    "brand_label": "Brand Label",
+    "pim_description": "PIM Description",
+    "aaia_brand_id": "AAIA Brand ID",
+    "srp5": "SRP5",
+    "interchange": "Interchange"
+  },
+  "rules": {
+    "strict_date_validation": true,
+    "allow_blank_srp5": true
+  }
+}
