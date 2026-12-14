@@ -4,9 +4,9 @@
 
 In one saved run, **37 part type and brand combinations led to 44 requests**. The browser recorded 43 successful submissions, including one that needed a retry. The report identified the remaining request and the step where it failed.
 
-![Replay showing the cutoff filter, one part type matching two catalog descriptions, a successful retry and one failed request in the email report.](assets/workflow.gif)
+![The ACES export form with the Interchange SRP5 field focused and the Schedule, Export and Close buttons visible. Confidential values are covered.](assets/export-dialog.png)
 
-*Edited replay of a saved run. The tables show selected rows and columns with names replaced and load dates reduced to years. The log excerpts are time compressed. The final view uses the project's email template with the saved results. No new exports or emails were sent to make this walkthrough.*
+*Original browser screenshot from August 3, 2026. The automation captured the form when it timed out waiting for a dropdown. The highlighted field is an optional export filter. Solid masks cover company identifiers, contact details and catalog records.*
 
 ## The business problem
 
@@ -68,11 +68,9 @@ On August 11, 2026, the workflow evaluated **690 tracker rows** using a January 
 | Seven | 1 | 7 |
 | **Total** | **37** | **44** |
 
-In the replay, **Part type 15** and **Brand C** map to two descriptions. The second request, row 17, failed during selection and succeeded on its next attempt. Row 27 failed at the same step on all three attempts. The other 42 requests succeeded on the first attempt.
+Request 17 was the second of two requests for the same part type and brand. The first attempt to select its description failed, and the next attempt succeeded. Request 27 failed at the same step on all three attempts. The other 42 requests succeeded on the first attempt.
 
 The run sent the report and returned a failure status, preserving the exception for follow-up. An analyst could see which selection failed without reading the entire log.
-
-[View the retry log](assets/retry-log.png) · [View the report excerpt](assets/submission-report.png)
 
 ## Current scope
 
